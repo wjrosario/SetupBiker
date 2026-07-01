@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SetupBiker — Mi Garage</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgNDgiIGZpbGw9Im5vbmUiPgogIDwhLS0gQ8OtcmN1bG8gaXpxdWllcmRvOiBsbGF2ZSBpbmdsZXNhIC0tPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjIiIHI9IjE0IiBzdHJva2U9IiMzQTVDMkUiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPgogIDwhLS0gV3JlbmNoIGljb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQsMjIpIiBzdHJva2U9IiMzQTVDMkUiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTS01IDUgTDMgLTMiIC8+CiAgICA8cGF0aCBkPSJNMyAtMyBRNyAtNyA3IC0zIFE3IDEgMyAtMyIgZmlsbD0iIzNBNUMyRSIgc3Ryb2tlPSJub25lIi8+CiAgICA8Y2lyY2xlIGN4PSIzIiBjeT0iLTMiIHI9IjMuNSIgc3Ryb2tlPSIjM0E1QzJFIiBmaWxsPSJub25lIi8+CiAgICA8cGF0aCBkPSJNLTYgNCBMLTQgNiIgLz4KICA8L2c+CgogIDwhLS0gQ8OtcmN1bG8gY2VudHJhbDogcGxheSAtLT4KICA8Y2lyY2xlIGN4PSI1MiIgY3k9IjIyIiByPSIxNCIgc3Ryb2tlPSIjM0E1QzJFIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz4KICA8IS0tIFBsYXkgdHJpYW5nbGUgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSI0NywxNiA0NywyOCA2MCwyMiIgZmlsbD0iIzNBNUMyRSIvPgoKICA8IS0tIEPDrXJjdWxvIGRlcmVjaG86IHJ1ZWRhIChyZWxsZW5vKSAtLT4KICA8Y2lyY2xlIGN4PSI4MiIgY3k9IjIyIiByPSIxNCIgZmlsbD0iIzNBNUMyRSIvPgogIDwhLS0gSHViIC0tPgogIDxjaXJjbGUgY3g9IjgyIiBjeT0iMjIiIHI9IjUiIGZpbGw9IiNFOEVERDkiLz4KICA8IS0tIFNwb2tlcyAtLT4KICA8bGluZSB4MT0iODIiIHkxPSI5IiB4Mj0iODIiIHkyPSIxNSIgc3Ryb2tlPSIjRThFREQ5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjgyIiB5MT0iMjkiIHgyPSI4MiIgeTI9IjM1IiBzdHJva2U9IiNFOEVERDkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iNjkiIHkxPSIyMiIgeDI9Ijc1IiB5Mj0iMjIiIHN0cm9rZT0iI0U4RUREOSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSI4OSIgeTE9IjIyIiB4Mj0iOTUiIHkyPSIyMiIgc3Ryb2tlPSIjRThFREQ5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjczIiB5MT0iMTMiIHgyPSI3NyIgeTI9IjE3IiBzdHJva2U9IiNFOEVERDkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iODciIHkxPSIyNyIgeDI9IjkxIiB5Mj0iMzEiIHN0cm9rZT0iI0U4RUREOSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSI5MSIgeTE9IjEzIiB4Mj0iODciIHkyPSIxNyIgc3Ryb2tlPSIjRThFREQ5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjczIiB5MT0iMzEiIHgyPSI3NyIgeTI9IjI3IiBzdHJva2U9IiNFOEVERDkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIElubmVyIGRvdCAtLT4KICA8Y2lyY2xlIGN4PSI4MiIgY3k9IjIyIiByPSIyIiBmaWxsPSIjM0E1QzJFIi8+Cjwvc3ZnPgo=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <a class="brand" href="#">
+    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgNDgiIGZpbGw9Im5vbmUiPgogIDwhLS0gQ8OtcmN1bG8gaXpxdWllcmRvOiBsbGF2ZSBpbmdsZXNhIC0tPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjIiIHI9IjE0IiBzdHJva2U9IiMzQTVDMkUiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPgogIDwhLS0gV3JlbmNoIGljb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQsMjIpIiBzdHJva2U9IiMzQTVDMkUiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTS01IDUgTDMgLTMiIC8+CiAgICA8cGF0aCBkPSJNMyAtMyBRNyAtNyA3IC0zIFE3IDEgMyAtMyIgZmlsbD0iIzNBNUMyRSIgc3Ryb2tlPSJub25lIi8+CiAgICA8Y2lyY2xlIGN4PSIzIiBjeT0iLTMiIHI9IjMuNSIgc3Ryb2tlPSIjM0E1QzJFIiBmaWxsPSJub25lIi8+CiAgICA8cGF0aCBkPSJNLTYgNCBMLTQgNiIgLz4KICA8L2c+CgogIDwhLS0gQ8OtcmN1bG8gY2VudHJhbDogcGxheSAtLT4KICA8Y2lyY2xlIGN4PSI1MiIgY3k9IjIyIiByPSIxNCIgc3Ryb2tlPSIjM0E1QzJFIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz4KICA8IS0tIFBsYXkgdHJpYW5nbGUgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSI0NywxNiA0NywyOCA2MCwyMiIgZmlsbD0iIzNBNUMyRSIvPgoKICA8IS0tIEPDrXJjdWxvIGRlcmVjaG86IHJ1ZWRhIChyZWxsZW5vKSAtLT4KICA8Y2lyY2xlIGN4PSI4MiIgY3k9IjIyIiByPSIxNCIgZmlsbD0iIzNBNUMyRSIvPgogIDwhLS0gSHViIC0tPgogIDxjaXJjbGUgY3g9IjgyIiBjeT0iMjIiIHI9IjUiIGZpbGw9IiNFOEVERDkiLz4KICA8IS0tIFNwb2tlcyAtLT4KICA8bGluZSB4MT0iODIiIHkxPSI5IiB4Mj0iODIiIHkyPSIxNSIgc3Ryb2tlPSIjRThFREQ5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjgyIiB5MT0iMjkiIHgyPSI4MiIgeTI9IjM1IiBzdHJva2U9IiNFOEVERDkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iNjkiIHkxPSIyMiIgeDI9Ijc1IiB5Mj0iMjIiIHN0cm9rZT0iI0U4RUREOSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSI4OSIgeTE9IjIyIiB4Mj0iOTUiIHkyPSIyMiIgc3Ryb2tlPSIjRThFREQ5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjczIiB5MT0iMTMiIHgyPSI3NyIgeTI9IjE3IiBzdHJva2U9IiNFOEVERDkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iODciIHkxPSIyNyIgeDI9IjkxIiB5Mj0iMzEiIHN0cm9rZT0iI0U4RUREOSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSI5MSIgeTE9IjEzIiB4Mj0iODciIHkyPSIxNyIgc3Ryb2tlPSIjRThFREQ5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjczIiB5MT0iMzEiIHgyPSI3NyIgeTI9IjI3IiBzdHJva2U9IiNFOEVERDkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIElubmVyIGRvdCAtLT4KICA8Y2lyY2xlIGN4PSI4MiIgY3k9IjIyIiByPSIyIiBmaWxsPSIjM0E1QzJFIi8+Cjwvc3ZnPgo=" class="brand-logo" alt="SetupBiker">
+    <span class="brand-name">SetupBiker</span>
+  </a>
+  <div class="bike-select-wrap">
+    <select id="bikeSelect" aria-label="Seleccionar bicicleta"></select>
+    <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none">
+      <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="topbar-actions">
+    <button class="btn btn-primary btn-sm" id="btnNewBike">＋ Nueva bici</button>
+    <button class="btn btn-ghost btn-sm" id="btnResetSpecs" title="Restaurar specs originales">↺ Restaurar</button>
+  </div>
+</header>
+
+<!-- TABS -->
+<nav class="tabs-wrap" id="tabs">
+  <button class="tab-btn active" data-view="ficha">🚴 Ficha técnica</button>
+  <button class="tab-btn" data-view="mantenimiento">🔧 Mantenimiento <span class="tab-count" id="countComp">0</span></button>
+  <button class="tab-btn" data-view="accesorios">🎒 Accesorios <span class="tab-count" id="countAcc">0</span></button>
+  <button class="tab-btn" data-view="bitacora">📓 Bitácora</button>
+</nav>
+
+<main>
+
+  <!-- ============ FICHA TÉCNICA ============ -->
+  <section class="view active" id="view-ficha">
+    <!-- Hero -->
+    <div class="bike-hero">
+      <div class="hero-img-wrap" id="heroImgWrap">
+        <span class="hero-year-tag" id="heroYear"></span>
+        <img id="bikeImg" src="" alt="Bici">
+        <label class="hero-upload-btn" title="Cambiar imagen">
+          <span>📷</span> Cambiar foto
+          <input type="file" id="bikeImgFile" accept="image/*" style="display:none">
+        </label>
+      </div>
+      <div class="hero-info">
+        <div class="hero-eyebrow" id="heroEyebrow">Giant · Gravel · 2026</div>
+        <h1 class="hero-title" id="heroTitle" data-field="nombre" contenteditable="true" spellcheck="false"></h1>
+        <div class="hero-price" id="heroPrice" data-field="precio" contenteditable="true" spellcheck="false"></div>
+        <p class="hero-desc" id="heroDesc" data-field="descripcion" contenteditable="true" spellcheck="false"></p>
+        <div class="meta-pills" id="heroPills"></div>
+      </div>
+    </div>
+
+    <!-- Specs -->
+    <div class="specs-header">
+      <h3>Especificaciones técnicas</h3>
+    </div>
+    <div class="specs-grid" id="specsGrid"></div>
+  </section>
+
+  <!-- ============ MANTENIMIENTO ============ -->
+  <section class="view" id="view-mantenimiento">
+    <div class="odo-card">
+      <div class="odo-icon">🛣️</div>
+      <div>
+        <div class="odo-label">Kilometraje acumulado</div>
+        <div class="odo-input-wrap">
+          <input type="number" id="odoInput" min="0" step="1" placeholder="0">
+          <span class="odo-unit">km</span>
+        </div>
+      </div>
+      <div class="odo-hint">Actualizá este número y el desgaste de cada componente se recalcula automáticamente.</div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>Componentes &amp; vida útil</h2>
+        <p>Cadena, cubiertas, pastillas, cables… todo lo que se desgasta.</p>
+      </div>
+      <button class="btn btn-primary" id="btnAddComp">＋ Agregar componente</button>
+    </div>
+    <div id="compWrap"></div>
+
+    <!-- Historial de service -->
+    <div class="section-head" style="margin-top:32px">
+      <div>
+        <h2>Historial de service</h2>
+        <p>Registrá cada revisión o arreglo con fecha, taller y costo.</p>
+      </div>
+      <button class="btn btn-secondary" id="btnAddService">＋ Agregar servicio</button>
+    </div>
+    <div id="serviceWrap"></div>
+  </section>
+
+  <!-- ============ ACCESORIOS ============ -->
+  <section class="view" id="view-accesorios">
+    <div class="section-head">
+      <div>
+        <h2>Accesorios &amp; mejoras</h2>
+        <p>Todo lo que sumaste: desde cuándo, cuánto costó y sus recursos.</p>
+      </div>
+      <button class="btn btn-primary" id="btnAddAcc">＋ Agregar accesorio</button>
+    </div>
+    <div class="acc-grid" id="accGrid"></div>
+    <div id="accTotalBar" style="display:none" class="acc-total-bar">
+      <span class="label">💰 Total invertido en accesorios</span>
+      <span class="amount" id="accTotal"></span>
+    </div>
+  </section>
+
+  <!-- ============ BITÁCORA ============ -->
+  <section class="view" id="view-bitacora">
+    <div class="section-head">
+      <div>
+        <h2>Bitácora de salidas</h2>
+        <p>Registrá tus rutas, el clima, la distancia y tus notas personales.</p>
+      </div>
+      <button class="btn btn-primary" id="btnAddRide">＋ Nueva salida</button>
+    </div>
+    <div id="ridesWrap"></div>
+  </section>
+
+</main>
+
+<!-- ============ MODAL: NUEVA / EDITAR BICI ============ -->
+<div class="modal-backdrop" id="modalBike">
+  <div class="modal" style="max-width:640px">
+    <h3 id="modalBikeTitle">Nueva bicicleta</h3>
+    <input type="hidden" id="bikeEditId">
+
+    <div class="field-row">
+      <div class="field">
+        <label>Nombre del modelo</label>
+        <input type="text" id="bikeEditNombre" placeholder="Ej: Trek Checkpoint SL 5">
+      </div>
+      <div class="field">
+        <label>Año</label>
+        <input type="text" id="bikeEditAnio" placeholder="2026">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Precio</label>
+        <input type="text" id="bikeEditPrecio" placeholder="$0">
+      </div>
+      <div class="field">
+        <label>Color</label>
+        <input type="text" id="bikeEditColor" placeholder="Ej: Midnight Blue">
+      </div>
+    </div>
+    <div class="field">
+      <label>Talles disponibles</label>
+      <input type="text" id="bikeEditTalles" placeholder="XS, S, M, L, XL">
+    </div>
+    <div class="field">
+      <label>Descripción</label>
+      <textarea id="bikeEditDesc" placeholder="Descripción libre del modelo…"></textarea>
+    </div>
+    <div class="field">
+      <label>Imagen</label>
+      <div class="upload-drop-zone" id="bikeImgDropZone">
+        <div class="icon">🖼️</div>
+        <div>Arrastrá una foto o <strong>hacé click</strong> para seleccionar</div>
+        <div class="field-hint">PNG, JPG, WebP — max 5 MB</div>
+        <input type="file" id="bikeImgUpload" accept="image/*" style="display:none">
+      </div>
+      <div class="upload-preview" id="bikeImgPreview"></div>
+    </div>
+    <div class="field">
+      <label>Link de la ficha oficial (opcional)</label>
+      <input type="url" id="bikeEditFuente" placeholder="https://…">
+    </div>
+
+    <!-- Specs builder -->
+    <div class="field">
+      <label>Especificaciones técnicas</label>
+      <p style="font-size:12px;color:var(--text-tertiary);margin-bottom:10px">
+        Agregá los grupos y campos que necesites. Nada es obligatorio.
+      </p>
+      <div id="specBuilder"></div>
+      <button class="add-field-btn" id="btnAddSpecGroup" style="margin-top:8px">＋ Agregar grupo de specs</button>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnCancelBike">Cancelar</button>
+      <button class="btn btn-primary" id="btnSaveBike">Guardar bicicleta</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: COMPONENTE ============ -->
+<div class="modal-backdrop" id="modalComp">
+  <div class="modal">
+    <h3 id="modalCompTitle">Agregar componente</h3>
+    <input type="hidden" id="compId">
+    <div class="field">
+      <label>Nombre del componente</label>
+      <input type="text" id="compNombre" placeholder="Ej: Cadena KMC X12L-1">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Tipo</label>
+        <select id="compTipo">
+          <option value="">— Sin categoría —</option>
+          <option value="cadena">Cadena</option>
+          <option value="cubierta">Cubierta</option>
+          <option value="pastilla">Pastillas de freno</option>
+          <option value="cable">Cables y fundas</option>
+          <option value="rodamiento">Rodamientos / pedalier</option>
+          <option value="cinta">Cinta de manubrio</option>
+          <option value="aceite">Aceite / lubricante</option>
+          <option value="otro">Otro</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Estado actual</label>
+        <select id="compEstado">
+          <option value="nuevo">✅ Nuevo / Recién instalado</option>
+          <option value="en-uso">🔄 En uso</option>
+          <option value="revisar">⚠️ Para revisar</option>
+          <option value="reemplazar">❌ Para reemplazar</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Fecha de instalación</label>
+        <input type="date" id="compFecha">
+      </div>
+      <div class="field">
+        <label>Km al instalarlo</label>
+        <input type="number" id="compKmInicio" min="0" value="0">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Vida útil estimada (km)</label>
+        <input type="number" id="compVidaUtil" min="1" placeholder="Ej: 3000">
+        <div class="field-hint">Dejalo vacío si no querés trackear desgaste.</div>
+      </div>
+      <div class="field">
+        <label>Costo de instalación</label>
+        <input type="number" id="compCosto" min="0" placeholder="$0">
+      </div>
+    </div>
+    <div class="field">
+      <label>Marca / Modelo específico</label>
+      <input type="text" id="compMarca" placeholder="Ej: Shimano CN-HG601 12v">
+    </div>
+    <div class="field">
+      <label>Notas</label>
+      <textarea id="compNotas" placeholder="Observaciones, taller, etc."></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnCancelComp">Cancelar</button>
+      <button class="btn btn-primary" id="btnSaveComp">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: SERVICE ============ -->
+<div class="modal-backdrop" id="modalService">
+  <div class="modal">
+    <h3 id="modalServiceTitle">Registrar servicio</h3>
+    <input type="hidden" id="serviceId">
+    <div class="field-row">
+      <div class="field">
+        <label>Fecha</label>
+        <input type="date" id="serviceFecha">
+      </div>
+      <div class="field">
+        <label>Km en el momento</label>
+        <input type="number" id="serviceKm" min="0" placeholder="0">
+      </div>
+    </div>
+    <div class="field">
+      <label>Descripción del servicio</label>
+      <input type="text" id="serviceDesc" placeholder="Ej: Service completo, cambio de cadena y pastillas">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Taller / Mecánico</label>
+        <input type="text" id="serviceTaller" placeholder="Ej: Bike Shop Centro">
+      </div>
+      <div class="field">
+        <label>Costo total</label>
+        <input type="number" id="serviceCosto" min="0" placeholder="$0">
+      </div>
+    </div>
+    <div class="field">
+      <label>Notas adicionales</label>
+      <textarea id="serviceNotas" placeholder="Qué se hizo, qué partes se reemplazaron…"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnCancelService">Cancelar</button>
+      <button class="btn btn-primary" id="btnSaveService">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: ACCESORIO ============ -->
+<div class="modal-backdrop" id="modalAcc">
+  <div class="modal">
+    <h3 id="modalAccTitle">Agregar accesorio</h3>
+    <input type="hidden" id="accId">
+    <div class="field">
+      <label>Nombre</label>
+      <input type="text" id="accNombre" placeholder="Ej: Alforja de cuadro Apidura 0.8L">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Categoría</label>
+        <select id="accCategoria">
+          <option value="">— Sin categoría —</option>
+          <option value="bolsa">Bolsa / Alforja</option>
+          <option value="iluminacion">Iluminación</option>
+          <option value="computadora">Computadora / GPS</option>
+          <option value="portaequipaje">Portaequipaje</option>
+          <option value="seguridad">Seguridad / Candado</option>
+          <option value="hidratacion">Hidratación</option>
+          <option value="herramientas">Herramientas / Multi-tool</option>
+          <option value="ropa">Ropa / Protección</option>
+          <option value="otro">Otro</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Fecha de compra</label>
+        <input type="date" id="accFecha">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Costo</label>
+        <input type="number" id="accCosto" min="0" placeholder="0">
+      </div>
+      <div class="field">
+        <label>Marca / Modelo</label>
+        <input type="text" id="accMarca" placeholder="Ej: Apidura, Garmin…">
+      </div>
+    </div>
+    <div class="field">
+      <label>Foto del accesorio</label>
+      <div class="upload-drop-zone" id="accImgDropZone">
+        <div class="icon">📷</div>
+        <div>Arrastrá una foto o <strong>hacé click</strong></div>
+        <input type="file" id="accImgUpload" accept="image/*" style="display:none">
+      </div>
+      <div class="upload-preview" id="accImgPreview"></div>
+    </div>
+    <div class="field">
+      <label>Links (web, manual, video…)</label>
+      <div class="links-list" id="linksList"></div>
+      <button class="add-link-btn" id="btnAddLink">＋ Agregar link</button>
+    </div>
+    <div class="field">
+      <label>Notas</label>
+      <textarea id="accNotas" placeholder="Dónde se compró, observaciones, opinión…"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnCancelAcc">Cancelar</button>
+      <button class="btn btn-primary" id="btnSaveAcc">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: RIDE / BITÁCORA ============ -->
+<div class="modal-backdrop" id="modalRide">
+  <div class="modal">
+    <h3 id="modalRideTitle">Registrar salida</h3>
+    <input type="hidden" id="rideId">
+    <div class="field-row">
+      <div class="field">
+        <label>Fecha</label>
+        <input type="date" id="rideFecha">
+      </div>
+      <div class="field">
+        <label>Distancia (km)</label>
+        <input type="number" id="rideKm" min="0" step="0.1" placeholder="0.0">
+      </div>
+    </div>
+    <div class="field">
+      <label>Nombre de la ruta</label>
+      <input type="text" id="rideNombre" placeholder="Ej: Ruta de la Grava — Luján">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Desnivel positivo (m)</label>
+        <input type="number" id="rideDesnivel" min="0" placeholder="0">
+      </div>
+      <div class="field">
+        <label>Clima</label>
+        <select id="rideClima">
+          <option value="">— —</option>
+          <option>☀️ Soleado</option>
+          <option>⛅ Parcialmente nublado</option>
+          <option>🌧️ Lluvia</option>
+          <option>💨 Ventoso</option>
+          <option>🌡️ Calor extremo</option>
+          <option>🥶 Frío</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label>Link Strava / Komoot / Garmin</label>
+      <input type="url" id="rideLink" placeholder="https://strava.com/activities/…">
+    </div>
+    <div class="field">
+      <label>Notas personales</label>
+      <textarea id="rideNotas" placeholder="Cómo me sentí, puntos de interés, incidentes…"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnCancelRide">Cancelar</button>
+      <button class="btn btn-primary" id="btnSaveRide">Guardar salida</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
